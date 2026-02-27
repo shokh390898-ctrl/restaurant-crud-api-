@@ -1,5 +1,6 @@
-import Food from "../models/foodModel.js";
 import { validate as isUUID } from "uuid";
+
+import Food from "../models/foodModel.js";
 
 const checkUUID = (id) => {
     if (!isUUID(id)) {

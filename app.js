@@ -1,4 +1,5 @@
 import express from "express";
+
 import foodRoutes from "./routes/foodRoutes.js";
 import { errorHandler } from "./middlewares/errorMiddleware.js";
 
